@@ -46,6 +46,7 @@ My commentary: This is where things get interesting. Generating a picture is one
 What deserves investigation: Motion quality, visual artifacts, character consistency, maximum clip duration, scene continuity, and generation costs.
 
 Official website: [https://seduced.com](https://seduced.com/t/69176dcc88ededa7ec078998)
+
 3. PornWorks
 The generator-first platform.
 
@@ -127,6 +128,7 @@ What deserves investigation: Character memory, image consistency, voice quality,
 
 Official website: [https://promptchan.com
 ](https://promptchan.com/m/g04Wn0G4cmeyQOvqZ045V1Qseca2)
+
 5. aiAllure
 The AI companion ecosystem.
 
