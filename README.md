@@ -178,7 +178,7 @@ My commentary: This is less about generating one perfect image and more about bu
 
 What deserves investigation: Conversation continuity, memory behavior, character customization, voice quality, media storage, privacy, and the actual limits behind the advertised unlimited features.
 
-Official website: https://www.aiallure.com
+Official website: [https://www.aiallure.com](https://www.aiallure.com/?ref=3NZlfMtnxlN6vDY7IQmF6TQkPXK&sub1=source&sub2=placement&sub3=creative&sub4=audience&sub5=test-01)
 
 Overall comparison
 Platform	Main specialization	Main advantage
